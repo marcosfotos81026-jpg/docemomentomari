@@ -1,0 +1,5 @@
+{
+  "name": "docemomento",
+  "description": "Um sistema completo de gestão para sorveterias com foco em engenharia de produtos, precificação automática para delivery (iFood), PDV dinâmico e controle financeiro detalhado.",
+  "requestFramePermissions": []
+}
